@@ -1,4 +1,4 @@
-from enum import nonmember
+
 
 
 class FiguraGeometrica:
